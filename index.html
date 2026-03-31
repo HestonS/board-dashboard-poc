@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Board Dashboard (POC)</title>
+  <meta name="description" content="Static board dashboard proof-of-concept." />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">BD</div>
+      <div>
+        <h1>Board Dashboard</h1>
+        <p class="subtitle">Proof of Concept • Read-only</p>
+      </div>
+    </div>
+
+    <div class="header-meta">
+      <span id="envBadge" class="badge badge--poc">POC</span>
+      <span class="meta">
+        Last updated: <strong id="lastUpdated">—</strong>
+      </span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid grid--kpis" aria-label="Key metrics">
+      <article class="card">
+        <div class="card__label">Financial</div>
+        <div class="kpi">
+          <div class="kpi__value" id="kpiBudget">—</div>
+          <div class="kpi__hint" id="kpiBudgetHint">Budget utilisation</div>
+        </div>
+        <div class="trend">
+          <span class="dot dot--good"></span>
+          <span id="kpiBudgetTrend">On track</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__label">Programmes</div>
+        <div class="kpi">
+          <div class="kpi__value" id="kpiActive">—</div>
+          <div class="kpi__hint">Active initiatives</div>
+        </div>
+        <div class="trend">
+          <span class="dot dot--neutral"></span>
+          <span id="kpiActiveTrend">Stable</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__label">Operations</div>
+        <div class="kpi">
+          <div class="kpi__value" id="kpiRisks">—</div>
+          <div class="kpi__hint">Open high risks</div>
+        </div>
+        <div class="trend">
+          <span class="dot dot--warn"></span>
+          <span id="kpiRisksTrend">Requires attention</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__label">Governance</div>
+        <div class="kpi">
+          <div class="kpi__value" id="kpiCompliance">—</div>
+          <div class="kpi__hint">Compliance status</div>
+        </div>
+        <div class="trend">
+          <span class="dot dot--good"></span>
+          <span id="kpiComplianceTrend">Green</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid grid--two" aria-label="Highlights and risks">
+      <article class="card">
+        <div class="card__header">
+          <h2>Highlights</h2>
+          <p class="muted">Key wins since last board pack</p>
+        </div>
+        <ul id="highlights" class="list"></ul>
+      </article>
+
+      <article class="card">
+        <div class="card__header">
+          <h2>Top Risks</h2>
+          <p class="muted">Board-level risks requiring oversight</p>
+        </div>
+        <ul id="risks" class="list"></ul>
+      </article>
+    </section>
+
+    <section class="grid grid--two" aria-label="Actions and milestones">
+      <article class="card">
+        <div class="card__header">
+          <h2>Actions</h2>
+          <p class="muted">Open actions and owners</p>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Actions table" tabindex="0">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Action</th>
+                <th>Owner</th>
+                <th>Due</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="actions"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__header">
+          <h2>Milestones</h2>
+          <p class="muted">Upcoming key dates</p>
+        </div>
+
+        <ol id="milestones" class="timeline"></ol>
+      </article>
+    </section>
+
+    <section class="card" aria-label="Notes">
+      <div class="card__header">
+        <h2>Notes</h2>
+        <p class="muted">This is a static POC. Replace <code>data.json</code> with real data later.</p>
+      </div>
+
+      <div class="callout">
+        <strong>Security tip (for board use):</strong>
+        Host this behind Entra ID (SharePoint or Azure Static Web Apps with auth). Avoid public hosting.
+      </div>
+
+      <div class="footer-meta">
+        <span>Version: <strong id="version">—</strong></span>
+        <span>Data source: <strong id="dataSource">—</strong></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

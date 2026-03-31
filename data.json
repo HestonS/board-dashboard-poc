@@ -1,0 +1,43 @@
+{
+  "environment": "POC",
+  "version": "0.1",
+  "dataSource": "Static JSON (replace later)",
+  "lastUpdated": "2026-03-31 11:08 (SAST)",
+
+  "kpis": {
+    "budgetUtilisation": "72%",
+    "budgetTrend": "On track",
+    "activeInitiatives": "14",
+    "activeTrend": "Stable",
+    "openHighRisks": "3",
+    "riskTrend": "Requires attention",
+    "complianceStatus": "Green",
+    "complianceTrend": "No issues noted"
+  },
+
+  "highlights": [
+    { "title": "Quarterly reporting pack delivered", "note": "Delivered 2 days earlier than planned." },
+    { "title": "Grant disbursement cycle improved", "note": "Average turnaround reduced by 18%." },
+    { "title": "Audit evidence repository launched", "note": "Centralised evidence tracking for Q2." }
+  ],
+
+  "risks": [
+    { "title": "Vendor dependency", "note": "Single provider for a key platform component." },
+    { "title": "Data quality gaps", "note": "Two sources not aligned; remediation in progress." },
+    { "title": "Capacity constraints", "note": "Peak period resourcing requires additional cover." }
+  ],
+
+  "actions": [
+    { "action": "Approve revised risk appetite statement", "owner": "Board Chair", "due": "2026-04-12", "status": "Open" },
+    { "action": "Confirm Q2 budget reforecast assumptions", "owner": "CFO", "due": "2026-04-18", "status": "Open" },
+    { "action": "Review programme impact methodology", "owner": "COO", "due": "2026-04-25", "status": "Open" },
+    { "action": "Close FY audit points (batch 1)", "owner": "Head of Risk", "due": "2026-04-05", "status": "Closed" }
+  ],
+
+  "milestones": [
+    { "title": "Board pack distribution", "date": "2026-04-10" },
+    { "title": "Board meeting", "date": "2026-04-17" },
+    { "title": "Quarterly results sign-off", "date": "2026-04-24" },
+    { "title": "External audit status update", "date": "2026-04-30" }
+  ]
+}
